@@ -13,6 +13,13 @@ Its ChatGPT plugin adds practice using words from your study list.
 Yes. You can study vocabulary, grammar and listening at your own pace without
 a teacher or ChatGPT. You can also use Vocabulum alongside classes or tutoring.
 
+## Does Vocabulum use spaced repetition?
+
+Yes. The app brings words back for review and uses your answers to adjust
+the schedule. Difficult words return more often than familiar ones. Exercises
+include translation choices, listening, pictures, matching, word building,
+gaps and phrases; self-graded flashcards are a separate practice mode.
+
 ## Do I need Telegram?
 
 You can open the web app and sign in with Google. Telegram is another supported

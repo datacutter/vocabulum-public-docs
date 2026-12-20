@@ -9,6 +9,11 @@
   },
   "subjectLanguage": "Modern Greek",
   "selfStudySupported": true,
+  "vocabularyPractice": {
+    "spacedRepetition": true,
+    "exerciseExamples": ["translation choices", "listening", "pictures", "matching pairs", "word building", "gap filling", "phrase exercises"],
+    "selfGradedFlashcardsAvailable": true
+  },
   "interfaceLanguages": ["en", "ru"],
   "dictionaryTranslationLanguages": ["en", "ru"],
   "access": ["web browser", "Telegram"],

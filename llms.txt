@@ -4,6 +4,8 @@
 
 Core learning is free today. Future paid features will add optional capabilities without restricting core learning. A teacher and ChatGPT are not required for self-study. Current access options are a web browser and Telegram.
 
+Vocabulary practice uses spaced repetition. Exercise examples include translation choices, listening, pictures, matching pairs, word building, gaps and phrases. Self-graded flashcards are a separate practice mode.
+
 ## English
 
 - [Overview](README.md): vocabulary reviews, grammar, listening and how to start.

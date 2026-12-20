@@ -22,6 +22,21 @@ optional capabilities without restricting core learning.
 | Remember and understand Greek | Study words with audio and examples; return for scheduled reviews, grammar and listening practice. | [Explore the app](https://www.vocabulum.app/?utm_source=github&utm_medium=referral&utm_campaign=public_repo) |
 | Use the Greek words you study | Practise dialogues, translation and writing with a small selection of your Vocabulum words in ChatGPT. | [Connect ChatGPT](CHATGPT.md) |
 
+## How practice works
+
+Vocabulum uses spaced repetition to bring words back for review. Your answers
+help shape the schedule: difficult words return more often, familiar words
+less often. You can practise new words, review words that are due or focus on
+words you got wrong.
+
+Exercise formats include choosing a translation, recognising words by ear or
+picture, matching pairs, building words from letters and filling gaps. Phrase
+exercises include building phrases and completing dialogues. Self-graded
+flashcards are available as a separate practice mode.
+
+See [vocabulary practice in Vocabulum](https://www.vocabulum.app/vocabulary)
+for the current exercise formats and settings.
+
 ## Start learning
 
 Open the [web app](https://bot.vocabulum.app/miniapp/) and sign in with Google
