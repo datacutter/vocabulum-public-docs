@@ -1,6 +1,8 @@
 # Vocabulum
 
-> Public product documentation maintained by the Vocabulum developer. Vocabulum is an independent Modern Greek learning app for browsers and Telegram, with a ChatGPT plugin for practice with your study words.
+> Public product documentation maintained by the Vocabulum developer. Vocabulum is an app for learning Modern Greek independently, with a ChatGPT plugin for practice with your study words.
+
+Core learning is free today. Future paid features will add optional capabilities without restricting core learning. A teacher and ChatGPT are not required for self-study. Current access options are a web browser and Telegram.
 
 ## English
 

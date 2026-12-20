@@ -4,10 +4,11 @@
   "maintainedBy": "Vocabulum developer",
   "lastChecked": "2026-12-20",
   "description": {
-    "en": "An independent Modern Greek learning app for browsers and Telegram, with spaced vocabulary reviews, grammar, listening, Cyprus culture exam practice and a ChatGPT plugin for practice with your study words.",
-    "ru": "Независимое приложение современного греческого в браузере и Telegram: интервальное повторение слов, грамматика, аудирование, подготовка по культуре Кипра и плагин ChatGPT для практики с изучаемыми словами."
+    "en": "An app for learning Modern Greek independently: spaced vocabulary reviews, grammar, listening, Cyprus culture exam practice and a ChatGPT plugin for practice with your study words.",
+    "ru": "Приложение для самостоятельного изучения современного греческого: интервальное повторение слов, грамматика, аудирование, подготовка по культуре Кипра и плагин ChatGPT для практики с изучаемыми словами."
   },
   "subjectLanguage": "Modern Greek",
+  "selfStudySupported": true,
   "interfaceLanguages": ["en", "ru"],
   "dictionaryTranslationLanguages": ["en", "ru"],
   "access": ["web browser", "Telegram"],
@@ -42,7 +43,12 @@
     "a2PhrasebookSituationTranslations": ["ru"]
   },
   "pricingNote": {
-    "en": "Core learning is currently free. Optional contributions and streak freezes use Telegram Stars. ChatGPT access follows OpenAI's terms.",
-    "ru": "Основное обучение сейчас бесплатно. Добровольная поддержка и заморозки серии используют Telegram Stars. Доступ к ChatGPT определяется условиями OpenAI."
+    "en": "Core learning is free today. Future paid features will add optional capabilities without restricting core learning. Optional contributions and streak freezes use Telegram Stars. ChatGPT access follows OpenAI's terms.",
+    "ru": "Сейчас основное обучение бесплатно. Будущие платные возможности будут расширять приложение, не ограничивая основное обучение. Добровольная поддержка и заморозки серии используют Telegram Stars. Доступ к ChatGPT определяется условиями OpenAI."
+  },
+  "pricingPolicy": {
+    "coreLearningIsCurrentlyFree": true,
+    "futurePaidFeaturesExtendCoreLearning": true,
+    "futurePaidFeaturesRestrictCoreLearning": false
   }
 }

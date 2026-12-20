@@ -1,14 +1,18 @@
-# Vocabulum — learn Modern Greek and practise with your words
+# Vocabulum — learn Modern Greek on your own
 
 [Русский](README.ru.md) · [Website](https://www.vocabulum.app/) · [ChatGPT plugin](https://chatgpt.com/plugins/plugin_asdk_app_6ae036971b388191846c61809c6dd50d)
 
-Vocabulum is an independent app for learning Modern Greek in your browser and
-Telegram. Study vocabulary with spaced repetition, practise grammar and
+Vocabulum is an app for learning Modern Greek independently, at your own pace.
+Study vocabulary with spaced repetition, practise grammar and
 listening, or prepare for the Cyprus history and culture exam. Connect the
 Vocabulum plugin in ChatGPT to use words from your study list in conversations
 and writing practice.
 
 This is the product's public documentation, maintained by its developer.
+
+You can learn on your own without a teacher or ChatGPT, or use Vocabulum
+between classes. Core learning is free today. Future paid features will add
+optional capabilities without restricting core learning.
 
 ## Choose what you want to practise
 
@@ -36,8 +40,8 @@ words as learned or complete their scheduled reviews.
 
 - Vocabulum teaches Modern Greek. A2/B1 practice describes exercise targets,
   not a certified assessment of your level.
-- Core learning is currently free. Optional contributions and streak freezes
-  use Telegram Stars. ChatGPT access and availability follow OpenAI's terms.
+- Optional contributions and streak freezes use Telegram Stars. ChatGPT has
+  its own access terms and availability.
 - Cyprus culture practice is a separate subject from Greek language exams.
   Vocabulum is an independent preparation tool; its practice questions are not
   an official exam bank, and exam success is not guaranteed.

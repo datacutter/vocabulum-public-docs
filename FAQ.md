@@ -4,9 +4,14 @@
 
 ## What is Vocabulum?
 
-An independent Modern Greek learning app, available in a browser and Telegram,
-with vocabulary reviews, grammar, listening and Cyprus culture exam practice.
+An app for learning Modern Greek independently, with vocabulary reviews,
+grammar, listening and Cyprus culture exam practice.
 Its ChatGPT plugin adds practice using words from your study list.
+
+## Can I learn on my own?
+
+Yes. You can study vocabulary, grammar and listening at your own pace without
+a teacher or ChatGPT. You can also use Vocabulum alongside classes or tutoring.
 
 ## Do I need Telegram?
 
@@ -15,9 +20,10 @@ way to sign in and use the app.
 
 ## Is it free?
 
-Core learning is currently free. Optional contributions and streak freezes use
-Telegram Stars. ChatGPT has its own access terms and availability; Vocabulum
-does not provide or include a ChatGPT subscription.
+Core learning is free today. Future paid features will add optional capabilities
+without restricting core learning. Optional contributions and streak freezes
+use Telegram Stars. ChatGPT has its own access terms and availability;
+Vocabulum does not provide or include a ChatGPT subscription.
 
 ## Which languages and levels does it support?
 
