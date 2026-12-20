@@ -1,0 +1,62 @@
+# Vocabulum — learn Modern Greek and practise with your words
+
+[Русский](README.ru.md) · [Website](https://www.vocabulum.app/) · [ChatGPT plugin](https://chatgpt.com/plugins/plugin_asdk_app_6ae036971b388191846c61809c6dd50d)
+
+Vocabulum is an independent app for learning Modern Greek in your browser and
+Telegram. Study vocabulary with spaced repetition, practise grammar and
+listening, or prepare for the Cyprus history and culture exam. Connect the
+Vocabulum plugin in ChatGPT to use words from your study list in conversations
+and writing practice.
+
+This is the product's public documentation, maintained by its developer.
+
+## Choose what you want to practise
+
+| Your goal | How Vocabulum helps | Start here |
+| --- | --- | --- |
+| Prepare for the Cyprus history and culture exam | Review practice questions, work on mistakes and try a timed practice exam. | [Cyprus exam guide](CYPRUS-EXAM.md) |
+| Remember and understand Greek | Study words with audio and examples; return for scheduled reviews, grammar and listening practice. | [Explore the app](https://www.vocabulum.app/?utm_source=github&utm_medium=referral&utm_campaign=public_repo) |
+| Use the Greek words you study | Practise dialogues, translation and writing with a small selection of your Vocabulum words in ChatGPT. | [Connect ChatGPT](CHATGPT.md) |
+
+## Start learning
+
+Open the [web app](https://bot.vocabulum.app/miniapp/) and sign in with Google
+or Telegram. You can also [open Vocabulum inside Telegram](https://t.me/vocabulum_bot?startapp=m_github).
+The interface and dictionary translations support English and Russian.
+
+For personalised ChatGPT practice, use the same Vocabulum account, start studying
+a few words, then [install and connect the plugin](CHATGPT.md). Try:
+
+> Let's have an A2 Greek dialogue at the doctor's with my Vocabulum words.
+
+ChatGPT practice complements scheduled reviews in the app. It does not mark
+words as learned or complete their scheduled reviews.
+
+## What to know before you start
+
+- Vocabulum teaches Modern Greek. A2/B1 practice describes exercise targets,
+  not a certified assessment of your level.
+- Core learning is currently free. Optional contributions and streak freezes
+  use Telegram Stars. ChatGPT access and availability follow OpenAI's terms.
+- Cyprus culture practice is a separate subject from Greek language exams.
+  Vocabulum is an independent preparation tool; its practice questions are not
+  an official exam bank, and exam success is not guaranteed.
+- ChatGPT's available tools and voice features depend on your connection and
+  ChatGPT environment. AI feedback can contain mistakes.
+
+## Documentation and sources
+
+- [ChatGPT: setup, example requests and privacy](CHATGPT.md)
+- [Cyprus history and culture exam preparation](CYPRUS-EXAM.md)
+- [Frequently asked questions](FAQ.md)
+- [Product facts in JSON](product.json) · [Text navigation for assistants](llms.txt)
+- [Suggest a documentation correction](CONTRIBUTING.md)
+
+The [official website](https://www.vocabulum.app/),
+[integration guide](https://www.vocabulum.app/integrations/chatgpt),
+[privacy policy](https://www.vocabulum.app/privacy) and
+[terms](https://www.vocabulum.app/terms) are the canonical sources. This repository
+contains public product descriptions. Application source code, learner records
+and learning collections are maintained separately.
+
+Last checked: 20 December 2026. Features and platform availability can change.

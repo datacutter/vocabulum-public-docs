@@ -1,0 +1,48 @@
+{
+  "name": "Vocabulum",
+  "kind": "Public product documentation",
+  "maintainedBy": "Vocabulum developer",
+  "lastChecked": "2026-12-20",
+  "description": {
+    "en": "An independent Modern Greek learning app for browsers and Telegram, with spaced vocabulary reviews, grammar, listening, Cyprus culture exam practice and a ChatGPT plugin for practice with your study words.",
+    "ru": "Независимое приложение современного греческого в браузере и Telegram: интервальное повторение слов, грамматика, аудирование, подготовка по культуре Кипра и плагин ChatGPT для практики с изучаемыми словами."
+  },
+  "subjectLanguage": "Modern Greek",
+  "interfaceLanguages": ["en", "ru"],
+  "dictionaryTranslationLanguages": ["en", "ru"],
+  "access": ["web browser", "Telegram"],
+  "signInMethods": ["Google", "Telegram"],
+  "links": {
+    "website": "https://www.vocabulum.app/",
+    "websiteRu": "https://www.vocabulum.app/ru/",
+    "webApp": "https://bot.vocabulum.app/miniapp/",
+    "telegram": "https://t.me/vocabulum_bot?startapp=m_github",
+    "chatgptGuide": "https://www.vocabulum.app/integrations/chatgpt",
+    "chatgptPlugin": "https://chatgpt.com/plugins/plugin_asdk_app_6ae036971b388191846c61809c6dd50d",
+    "cyprusCultureExam": "https://www.vocabulum.app/cyprus-culture-exam",
+    "privacy": "https://www.vocabulum.app/privacy",
+    "terms": "https://www.vocabulum.app/terms"
+  },
+  "chatgpt": {
+    "personalisedPracticeRequires": ["installation", "connected Vocabulum account", "eligible study words", "relevant permissions"],
+    "examples": ["dialogue", "translation", "writing feedback", "A2/B1 practice tasks"],
+    "completesScheduledVocabularyReviews": false,
+    "marksWordsLearned": false,
+    "explicitWordManagementRequests": ["add existing dictionary cards", "pause cards", "resume cards"],
+    "culturePracticeRequiresSeparatePermission": true,
+    "toolAndVoiceAvailabilityVaries": true,
+    "installedVersionVerifiedByThisRepository": false
+  },
+  "limitations": {
+    "examPreparationIsIndependent": true,
+    "officialExamBank": false,
+    "examSuccessGuaranteed": false,
+    "a2B1TasksCertifyProficiency": false,
+    "aiFeedbackCanContainErrors": true,
+    "a2PhrasebookSituationTranslations": ["ru"]
+  },
+  "pricingNote": {
+    "en": "Core learning is currently free. Optional contributions and streak freezes use Telegram Stars. ChatGPT access follows OpenAI's terms.",
+    "ru": "Основное обучение сейчас бесплатно. Добровольная поддержка и заморозки серии используют Telegram Stars. Доступ к ChatGPT определяется условиями OpenAI."
+  }
+}

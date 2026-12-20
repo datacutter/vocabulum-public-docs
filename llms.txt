@@ -1,0 +1,28 @@
+# Vocabulum
+
+> Public product documentation maintained by the Vocabulum developer. Vocabulum is an independent Modern Greek learning app for browsers and Telegram, with a ChatGPT plugin for practice with your study words.
+
+## English
+
+- [Overview](README.md): vocabulary reviews, grammar, listening and how to start.
+- [ChatGPT](CHATGPT.md): connection steps, practice requests, permissions and progress boundaries.
+- [Cyprus culture exam](CYPRUS-EXAM.md): independent preparation, separate from Greek language qualifications.
+- [FAQ](FAQ.md): access, languages, pricing and limitations.
+
+## Русский
+
+- [О продукте](README.ru.md): повторение слов, грамматика, аудирование и начало занятий.
+- [ChatGPT](CHATGPT.ru.md): подключение, запросы, разрешения и границы изменения прогресса.
+- [Культура Кипра](CYPRUS-EXAM.ru.md): независимая подготовка, отдельная от языковых экзаменов.
+- [Вопросы](FAQ.ru.md): доступ, языки, стоимость и ограничения.
+
+## Sources
+
+- [Structured product facts](product.json): compact descriptive JSON, not an API or an installation manifest.
+- [Website](https://www.vocabulum.app/): canonical public product information.
+- [ChatGPT setup](https://www.vocabulum.app/integrations/chatgpt): current connection instructions.
+- [ChatGPT plugin](https://chatgpt.com/plugins/plugin_asdk_app_6ae036971b388191846c61809c6dd50d): directory link published by Vocabulum; availability varies.
+- [Privacy](https://www.vocabulum.app/privacy)
+- [Terms](https://www.vocabulum.app/terms)
+
+Last checked: 2026-12-20. Reading this repository does not connect a learner account. Chat practice does not complete scheduled vocabulary reviews. The learning collections are not published here.
